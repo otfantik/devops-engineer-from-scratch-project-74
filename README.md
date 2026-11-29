@@ -1,6 +1,7 @@
 # Упаковка в Docker Compose
 
 [![hexlet-check](https://github.com/otfantik/devops-engineer-from-scratch-project-74/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/otfantik/devops-engineer-from-scratch-project-74/actions)
+![CI/CD](https://github.com/otfantik/devops-engineer-from-scratch-project-74/actions/workflows/push.yml/badge.svg)
 
 Автоматизация развертывания и обновления локального окружения с помощью Docker Compose, Github Actions (CI), Makefile
 
