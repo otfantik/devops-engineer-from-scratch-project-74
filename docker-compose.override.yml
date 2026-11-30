@@ -8,3 +8,13 @@ services:
     command: ["sh", "-c", "make dev"]
     ports:
       - "8080:8080"
+
+  caddy:
+    image: caddy:2
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./services/caddy/Caddyfile:/etc/caddy/Caddyfile
