@@ -92,7 +92,7 @@ docker compose exec db psql -U postgres -c 'SELECT title FROM articles'
 Образ приложения публикуется на Docker Hub:
 
 Имя образа: otfantik/devops-engineer-from-scratch-project-74
-Теги: latest и <commit-sha> (полный SHA коммита, github.sha)
+Теги: latest и (полный SHA коммита, github.sha)
 Узнать, из какого коммита собран образ:
 
 ```
@@ -106,7 +106,7 @@ Workflow .github/workflows/push.yml на каждый push:
 
 Прогоняет тесты через Docker Compose (make ci). Если тесты падают — workflow останавливается, образ не пушится.
 Собирает production-образ (Dockerfile.production).
-Пушит на Docker Hub с тегами latest и <commit-sha>.
+Пушит на Docker Hub с тегами latest и (полный SHA коммита, github.sha).
 Пишет digest образа в Summary запуска.
 
 <details>
