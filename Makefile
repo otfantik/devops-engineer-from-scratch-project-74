@@ -1,3 +1,12 @@
+setup:
+	cp -n .env.example .env || true
+
+compose-up:
+	docker compose up
+
+compose-down:
+	docker compose down
+
 ci:
 	@docker compose -p blog-test -f docker-compose.yml up --abort-on-container-exit --exit-code-from app; \
 	status=$$?; \

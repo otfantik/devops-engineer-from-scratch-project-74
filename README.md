@@ -30,6 +30,8 @@ cd devops-engineer-from-scratch-project-74
 ```
 cp .env.example .env
 ```
+# отредактируйте .env: замените CHANGE_ME на пароль (например, password)
+# DATABASE_PASSWORD и POSTGRES_PASSWORD должны совпадать
 .env не коммитится (см. .gitignore). В нём — параметры подключения к PostgreSQL.
 Если .env не создан, Docker Compose использует значения по умолчанию из docker-compose.yml (переменные вида ${VAR:-default}).
 ## Использование
