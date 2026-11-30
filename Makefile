@@ -1,5 +1,9 @@
 setup:
 	cp -n .env.example .env || true
+	docker compose run --rm app make install
+
+install:
+	pnpm install
 
 compose-up:
 	docker compose up
