@@ -3,7 +3,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.production
+    image: otfantik/devops-engineer-from-scratch-project-74
+    pull_policy: build
     command: ["sh", "-c", "make test"]
     ports:
       - "8080:8080"
-    image: otfantik/devops-engineer-from-scratch-project-74
