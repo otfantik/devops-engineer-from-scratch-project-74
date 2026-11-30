@@ -45,7 +45,7 @@ describe("requests", () => {
       method: "GET",
       url: app.reverse("root"),
     });
-    expect(res.statusCode).toBe(999);
+    expect(res.statusCode).toBe(200);
   });
 
   test("GET 404", async () => {
